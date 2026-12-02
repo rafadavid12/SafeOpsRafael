@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "703099257992",
+    "project_id": "safeopsrafael",
+    "storage_bucket": "safeopsrafael.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:703099257992:android:11730473f6b7861d384b3d",
+        "android_client_info": {
+          "package_name": "com.example.safeopsrafael"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANezwcDLxPSodYrg-GDoappu6Acjn8nSQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
